@@ -1,0 +1,52 @@
+ANGRY BIRDS GO! PARA PS VITA (port del juego de Android)
+=========================================================
+
+Este VPK NO trae el juego: necesitas tu propio APK de Angry Birds Go!
+version 2.9.1 (armeabi-v7a). El juego se instala solo a partir de tu APK.
+
+REQUISITOS
+----------
+- PS Vita con HENkaku / Enso.
+- Plugin kubridge.skprx instalado en ur0:tai/ (seccion *KERNEL de config.txt).
+- libshacccg.suprx extraido (por ejemplo con ShaRKBR33D).
+- Unos 800 MB libres en ux0: (los datos del juego se descomprimen ahi).
+
+INSTALACION
+-----------
+1. Instala el VPK con VitaShell.
+2. Copia tu APK de Angry Birds Go! 2.9.1 a la carpeta:
+       ux0:data/abgo/
+   (crea la carpeta si no existe; el nombre del .apk da igual).
+3. Abre el juego. La primera vez aparece "Instalando el juego..." con una
+   barra de progreso: extrae y prepara los archivos (tarda unos minutos).
+4. Cuando termina, el juego arranca. La primera partida carga mas lento
+   porque prepara texturas y shaders; despues va rapido.
+5. Ya puedes borrar el APK de ux0:data/abgo/ si quieres liberar espacio.
+
+Si el APK no es la version 2.9.1, el juego te lo indicara en pantalla.
+
+CONTROLES
+---------
+Pantalla tactil: funciona siempre, igual que en Android.
+
+En los menus (cursor en pantalla):
+  Cruceta / stick izquierdo / stick derecho : mover el cursor
+  X : tocar donde esta el cursor
+  O : atras
+  L / R : pasar pagina
+
+En carrera:
+  Cruceta / stick izquierdo / L / R : girar
+  X o Cuadrado : habilidad del pajaro
+  O (mantener) + cruceta : apuntar y lanzar con la resortera
+  START : pausa / continuar
+
+SELECT : cambia a mano entre controles de menu y de carrera
+         (por si alguna vez no lo detecta solo).
+
+DATOS
+-----
+Partida guardada y datos del juego: ux0:data/abgo/
+Registro (para reportar errores): ux0:data/abgo/loader.log
+
+Proyecto de fans sin animo de lucro. Angry Birds Go! pertenece a Rovio.

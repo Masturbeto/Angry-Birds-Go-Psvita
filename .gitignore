@@ -1,0 +1,22 @@
+# --- never commit game files (they belong to Rovio) ---
+*.apk
+*.so
+*.so.bak
+*.pak*
+*.vpk
+*.psp2dmp
+game/
+assets/
+
+# debug material taken from the game
+capturas/
+shaders_juego/
+
+# build output and local leftovers
+build/
+release/vpk/
+backup_debug/
+*.log
+*.velf
+*.elf
+sce_sys/package/
