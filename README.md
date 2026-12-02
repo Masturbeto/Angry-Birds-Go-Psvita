@@ -10,7 +10,7 @@ loader's patches (it checks the CRC of the original libraries to make sure the A
 
 ## Install (players)
 
-See [`release/LEEME.txt`](release/LEEME.txt) (Spanish). In short: install the VPK, copy your
+See [`release/README_EN.txt`](release/README_EN.txt) (English) or [`release/LEEME.txt`](release/LEEME.txt) (Spanish). In short: install the VPK, copy your
 `Angry Birds Go! 2.9.1` APK to `ux0:data/abgo/`, start the game and wait for the installer.
 
 Requirements: HENkaku/Ensō, `kubridge.skprx`, `libshacccg.suprx`, ~800 MB free on `ux0:`.
